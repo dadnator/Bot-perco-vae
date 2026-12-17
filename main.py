@@ -40,7 +40,7 @@ ROLES_PING = {
     "Brave": {"id": 1508691585641218170, "label": " Brave", "emoji": "<:TheSleepingBlossoms:1446119822260965436>", "row": 3},
     "Légion": {"id": 1478171491966128205, "label": " Légion", "emoji": "<:Legion:1478305376201085123>", "row": 3},
     "Honored": {"id": 1563825434028802089, "label": " Honored", "emoji": "<:Honored:1564164103726047242>", "row": 3},
-    "Dojo": {"id": 1583221184634429450, "label": " Dojo", "emoji": "🛡️", "row": 3},
+    "Dojo": {"id": 1583221184634429450, "label": " Dojo", "emoji": "<:Dojo:1583228023446966504>", "row": 3},
     
     # Ligne 5 : Yaco, La Secte, Prisme
     "La Secte": {"id": 1491550881492107264, "label": " La Secte", "emoji": "<:Lasecte:1491653111230500945>", "row": 4},
