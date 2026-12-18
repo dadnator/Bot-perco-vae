@@ -44,6 +44,7 @@ ROLES_PING = {
     
     # Ligne 5 : Yaco, La Secte, Prisme
     "La Secte": {"id": 1491550881492107264, "label": " La Secte", "emoji": "<:Lasecte:1491653111230500945>", "row": 4},
+    "Draft": {"id": 1583511608997715988, "label": " Draft", "emoji": "<:draft:1583511819606171699>", "row": 4},
     "Prisme": {"id": 1446129172064764020, "label": " Prisme", "emoji": "<:gotham:1451529054925881354>", "row": 4},
     "Simu": {"id": 1529740102299942932, "label": " Simu", "emoji": "🛡️", "row": 4, "style": discord.ButtonStyle.primary},
 
